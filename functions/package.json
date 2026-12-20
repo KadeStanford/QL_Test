@@ -2,7 +2,7 @@
   "name": "qualityexpress-functions",
   "description": "Quality Tire & Lube — Print API Cloud Functions",
   "engines": {
-    "node": "20"
+    "node": "22"
   },
   "main": "index.js",
   "dependencies": {
